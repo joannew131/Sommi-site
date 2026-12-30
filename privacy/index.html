@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Sommi</title>
+<meta name="description" content="How the Sommi app collects, uses, and shares information.">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --text: #1f1c1a;
+    --muted: #6b645e;
+    --rule: #e6e1d9;
+    --accent: #7a2e3a;
+    --table-head: #f2eee7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161413;
+      --text: #ece8e3;
+      --muted: #a69e96;
+      --rule: #34302c;
+      --accent: #d99aa4;
+      --table-head: #211e1c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 72px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  p, ul { margin: 0 0 16px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); margin-bottom: 24px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+  th { background: var(--table-head); font-weight: 600; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sommi Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> December 30, 2026</p>
+
+  <p>Sommi is operated by Joanne Wai ("Sommi", "we", "us"), who makes the Sommi app, which reads a restaurant's wine menu from a photo and suggests wines. This policy explains what information we collect, how we use it, who we share it with, and the choices you have.</p>
+
+  <p><strong>Contact:</strong> Joanne Wai, <a href="mailto:sommi.ai.sommelier@gmail.com">sommi.ai.sommelier@gmail.com</a>.</p>
+
+  <h2>Information we collect</h2>
+
+  <p><strong>Menu photos.</strong> When you scan a menu, the app sends the photos you take with the camera or choose from your photo library. We use them only to read the wine list. Please photograph the menu only, not people.</p>
+
+  <p><strong>What you tell us about a scan.</strong> If you enter a dish to pair with, or set taste preferences (such as favorite wine types, sweetness, acidity, tannin, body, and region), we send them with the scan to tailor the recommendations.</p>
+
+  <p><strong>Account information.</strong> If you create an account, we collect your email address. If you sign in with Google, we receive your email address, name, and profile picture from Google.</p>
+
+  <p><strong>Wines you save.</strong> If you save a wine you ordered, we store the wine's name, producer, vintage, region, and category, the wine card shown to you, the restaurant name, the food pairing, the date, and your rating, linked to your account.</p>
+
+  <p><strong>Scan records.</strong> For each scan we keep a record used to run and improve the service: when it happened, your app version and platform, how long each step took, which AI models were used, the number of photos, the food pairing and preferences you entered, the wine list and recommendations returned, and whether the scan succeeded. This record is not linked to your account.</p>
+
+  <p><strong>Technical information.</strong> Our servers and hosting providers automatically receive technical information such as your IP address and request times when the app connects to them.</p>
+
+  <p><strong>On your device.</strong> The app stores your taste preferences and a few settings on your device, such as whether you have seen the welcome screen. These stay on your device, except that your taste preferences are sent with each scan as described above.</p>
+
+  <p>We do not track you across other companies' apps or websites, and we do not sell your personal information.</p>
+
+  <h2>How we use information</h2>
+  <ul>
+    <li>To read menu photos and produce wine notes and recommendations.</li>
+    <li>To provide your account and your saved wines.</li>
+    <li>To keep the service working, measure speed and reliability, fix problems, and prevent abuse.</li>
+    <li>To communicate with you about your account or the service, for example sign-in links.</li>
+  </ul>
+
+  <h2>Who we share information with</h2>
+  <p>We share information only with service providers that run Sommi for us, under contracts that limit how they may use it:</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Provider</th><th>What it receives</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Google (Gemini API)</td><td>Menu photos, the extracted wine list, food pairing, and taste preferences</td><td>Reading the menu and writing tasting notes and recommendations</td></tr>
+        <tr><td>OpenAI (API)</td><td>The same as Google, only when Google's service is unavailable</td><td>Backup for the same purpose</td></tr>
+        <tr><td>Cloudflare (R2 storage)</td><td>Menu photos</td><td>Storing uploaded photos for up to 7 days so our servers can process them</td></tr>
+        <tr><td>Supabase</td><td>Account email, saved wines, scan records</td><td>Accounts and database</td></tr>
+        <tr><td>Render</td><td>All requests to our servers, including technical information</td><td>Hosting our servers</td></tr>
+        <tr><td>Google (Sign in with Google)</td><td>Sign-in, if you choose it</td><td>Authentication</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Under the terms we use them on, Google and OpenAI do not use the data we send through their APIs to train their AI models. They keep it for a limited time to detect abuse: up to 55 days at Google and up to 30 days at OpenAI.</p>
+  <p>We may also disclose information if the law requires it, to protect the rights and safety of our users or others, or as part of a merger or sale of the business.</p>
+
+  <h2>How long we keep information</h2>
+  <ul>
+    <li>Menu photos: deleted automatically 7 days after upload. We need a photo only while your scan runs.</li>
+    <li>Scan records: 90 days.</li>
+    <li>Account and saved wines: until you delete them or your account. Deleting your account deletes your saved wines.</li>
+    <li>Server logs: up to 7 days.</li>
+  </ul>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li>You can use the app without an account. You need one only to save wines and find them again on another device.</li>
+    <li>You can delete your account in the app: open Account, choose Delete account, and confirm. This permanently deletes your account and your saved wines right away. Scan records are not linked to your account, so they are kept for the period above. Scans and settings stored on your device stay there until you delete the app.</li>
+    <li>Depending on where you live, you may have the right to access, correct, delete, or export your personal information, or to object to its use. Contact us to make a request.</li>
+    <li>You can turn off camera or photo library access in your device settings. Scanning needs one of them.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Sommi is for adults of legal drinking age where they live (21 in the United States). We do not knowingly collect information from children under 13. If you believe a child under 13 has given us information, contact us and we will delete it.</p>
+
+  <h2>International transfers</h2>
+  <p>Our service providers may process information in the United States and other countries. When information is transferred out of the European Economic Area or the United Kingdom, we rely on our providers' Standard Contractual Clauses or their certification under the EU-U.S. Data Privacy Framework.</p>
+
+  <h2>Security</h2>
+  <p>We use reasonable measures to protect information, including encrypted connections. No method is completely secure.</p>
+
+  <h2>Changes</h2>
+  <p>We will post any change to this policy here and update the effective date. If a change is significant, we will tell you in the app.</p>
+
+  <footer>© 2026 Joanne Wai · <a href="../">Sommi</a></footer>
+</main>
+</body>
+</html>
